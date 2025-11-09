@@ -3,6 +3,7 @@ import ListboxComponent from "../shared/ListboxComponent";
 
 import { useForm, Controller } from "react-hook-form";
 import { DevTool } from "@hookform/devtools";
+import { EuroIcon } from "lucide-react";
 
 function NewAdForm() {
   const {
@@ -100,8 +101,8 @@ function NewAdForm() {
             name="price"
             id="price"
           />
-          <div className="absolute top-1/2 right-4 -translate-y-1/2 text-slate-700">
-            €
+          <div className="absolute top-1/2 right-2 -translate-y-1/2 text-slate-700">
+            <EuroIcon />
           </div>
         </div>
         {errors.price && (

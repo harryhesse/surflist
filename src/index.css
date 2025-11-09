@@ -1,4 +1,10 @@
+@import url("https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
 @import "tailwindcss";
+
+@theme {
+  --font-raleway: "Raleway", "sans-serif";
+  --font-worksans: "Work Sans", sans-serif;
+}
 
 form {
   @apply max-w-xl space-y-6;
