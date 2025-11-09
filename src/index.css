@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+form {
+  @apply max-w-xl space-y-6;
+}
+
+.form-group {
+  @apply flex flex-col items-start space-y-1.5;
+}
+
+input[type="text"],
+input[type="number"],
+textarea,
+.listbox-button {
+  @apply h-10 w-full rounded-sm border border-slate-400 pl-4 focus:outline-2 focus:outline-offset-2 focus:outline-cyan-400;
+}
+
+input[type="text"].is-invalid,
+input[type="number"].is-invalid,
+textarea.is-invalid,
+.listbox-button.is-invalid {
+  @apply border-red-400;
+}
+
+/* Hide arrows in Chrome, Safari, Edge, Opera */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Hide arrows in Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+textarea {
+  height: inherit;
+  @apply p-4;
+}
+
+.listbox-button {
+  @apply w-sm text-left;
+}
+
+.listbox-options {
+  @apply mt-1 mt-1.5 w-sm rounded-sm bg-slate-100 py-2 shadow-lg focus:outline-0;
+}
+
+.listbox-option {
+  @apply cursor-default py-2 pl-4;
+}
+
+.invalid-feedback {
+  @apply text-sm text-red-900;
+}
